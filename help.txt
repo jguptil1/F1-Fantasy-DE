@@ -1,0 +1,3 @@
+Running the database in dev
+
+uv run --env-file .env.dev python testConnectMD.py
