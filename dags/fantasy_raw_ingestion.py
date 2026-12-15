@@ -35,7 +35,7 @@ def fantasy_raw_ingestion():
     def apache_constructor_ingestion():
         from src.ingestion.constructor_fantasy import ingest_constructor_fantasy
 
-        return ingest_constructor_fantasy
+        return ingest_constructor_fantasy()
 
     apache_driver_ingestion()
     apache_constructor_ingestion()
